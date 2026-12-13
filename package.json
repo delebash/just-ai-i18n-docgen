@@ -1,7 +1,8 @@
 {
   "name": "just_ai_i18n_docgen",
+  "repository": "https://github.com/delebash/just-ai-i18n-docgen",
   "private": true,
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Translate i18n catalogues with a verifying AI pipeline.",
   "productName": "Just AI i18n & DocGen",
   "author": "delebash",
@@ -34,7 +35,7 @@
     "@delebash/core": "file:../just-core/packages/core",
     "@quasar/extras": "^2.1.0",
     "github-slugger": "^2.0.0",
-    "quasar": "^2.35.2"
+    "quasar": "^2.35.3"
   },
   "devDependencies": {
     "@biomejs/biome": "2.6.6",
@@ -43,7 +44,7 @@
     "@internationalized/number": "^3.6.9",
     "@intlify/eslint-plugin-vue-i18n": "^4.5.1",
     "@intlify/message-compiler": "11.4.18",
-    "@quasar/app-vite": "^3.10.3",
+    "@quasar/app-vite": "^3.10.4",
     "@vitejs/plugin-vue": "^6.0.10",
     "@vue/test-utils": "^2.5.1",
     "@vueuse/core": "^15.0.0",

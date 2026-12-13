@@ -26,6 +26,7 @@ import {
 import { computed, onBeforeUnmount, onMounted, watch } from "vue";
 import { useI18n } from "vue-i18n";
 import { useRouter } from "vue-router";
+import appMark from "../assets/images/app-mark.png";
 import splashPlate from "../assets/images/splash-plate.jpg";
 import TitleBar from "../components/TitleBar.vue";
 import { onShellEvent, setContextMenuLabels, setKeepRunning, setTrayLabels } from "../services/native.js";
@@ -96,7 +97,7 @@ onBeforeUnmount(() => {
     <q-drawer :model-value="true" side="left" behavior="desktop" :width="NAV_WIDTH">
       <nav class="shell__nav">
         <div class="shell__brand">
-          <span class="brand-mark">{{ t("app.mark") }}</span>
+          <img class="brand-mark" :src="appMark" alt="" />
           <span class="brand-name">{{ t("app.wordmark") }}</span>
         </div>
         <!-- role="none": QList is a list by default, and its children here are links, a button and a separator, never

@@ -1,10 +1,11 @@
 # What's new
 
-## Next release
+## v0.1.1
 
 - **Easier to read.** The quieter greys and the dark theme's red are a little darker or lighter, so all text
   meets the WCAG 2.2 AA contrast minimum in both themes; checkboxes, progress bars and the review fields now have
   names a screen reader reads out.
+- The sidebar, browser tab, and desktop app use the circuit emblem from the startup artwork.
 
 ## v0.1.0
 

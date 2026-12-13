@@ -119,7 +119,7 @@ describe("About", () => {
     expect(text()).toContain("Simple translation & help docs for your application");
     expect(text()).toContain("1.2.3");
     expect(text()).toContain("D:/hp-data");
-    expect(text()).toContain("github.com/delebash/just_ai_i18n_docgen");
+    expect(text()).toContain("github.com/delebash/just-ai-i18n-docgen");
     expect(text()).not.toContain("Electron");
     wrapper.unmount();
     shell.version = "44.7.0";

@@ -188,7 +188,7 @@ npm run release -- --platform windows
 ## Project structure
 
 ```
-just_ai_i18n_docgen/           ← a Quasar app (the family layout: the kit's docs/app-structure.md §Q)
+just-ai-i18n-docgen/           ← a Quasar app (the family layout: the kit's docs/app-structure.md §Q)
 ├── AGENTS.md                  ← the working rules and pointers for any AI (CLAUDE.md imports it)
 ├── README.md
 ├── docs/                      ← the user docs (the in-app Help; docs.tar.gz on release), indexed by toc.json
@@ -253,7 +253,7 @@ This repo is developed with [Claude Code](https://claude.com/claude-code), Anthr
 - **`AGENTS.md`** (which `CLAUDE.md` imports) is the brief: the commands and gates, the "what bites" list — a job writes only proposals, the engine never signs off, shielding is a substitution, one resolver, every path anchored to the config file — the layout, and the family rules.
 - **`docs/dev/`** — `README.md` (the reading order), `TASKS.md` (the live tracker), `IDEAS.md` (the backlog), `RESEARCH.md` (what is already known, with the proof — read its section before researching).
 - **`docs/`** is the user-facing reference, also shown on the website (published by hand from its repo, `npm run deploy`). A change a user can see updates it in the same commit.
-- **The real project** this tool translates is JustWrite's catalog (`justwrite-app/src/i18n/locales/en.json`, config `justwrite-app/just-ai-i18n-docgen/config.json`) — test against it, not a sandbox.
+- **The real project** this tool translates is JustWrite's catalog (`just-write/src/i18n/locales/en.json`, config `just-write/just-ai-i18n-docgen/config.json`) — test against it, not a sandbox.
 
 ### The agentic translation review
 

@@ -56,7 +56,7 @@ watch(() => props.section, (s) => { if (s) active.value = s; });
 // Updates — release notes for the kit UpdatesPanel (JW's pattern: source +
 // renderer app-side, presentation shared). Loaded lazily on first open. The version is the
 // server's (GET /v1/health — one number, package.json), never written here.
-const SOURCE_URL = "https://github.com/delebash/just_ai_i18n_docgen";
+const SOURCE_URL = "https://github.com/delebash/just-ai-i18n-docgen";
 // About: the desktop runtime (Electron's version; "" in a browser). Server: the command that starts
 // the server alone — the installed launcher's name.
 const runtime = shellVersion();

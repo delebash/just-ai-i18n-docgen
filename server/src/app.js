@@ -379,6 +379,7 @@ export function _retireGemma3Row() {
 /** installLlm's arguments — the same for the app and the routeless (CLI) boot. */
 const llmArgs = (h, dataDir) => ({
   db: h,
+  sourceRoot: SOURCE_ROOT,
   featureCatalog: FEATURE_CATALOG,
   featurePrompts: DEFAULT_FEATURE_PROMPTS, // one row per feature — see the header
   // a revised prompt reaches a database seeded before it (seed_feature_prompts.js)
