@@ -1,6 +1,6 @@
 # What's new
 
-## v0.1.1
+## v0.1.2
 
 - **Easier to read.** The quieter greys and the dark theme's red are a little darker or lighter, so all text
   meets the WCAG 2.2 AA contrast minimum in both themes; checkboxes, progress bars and the review fields now have
