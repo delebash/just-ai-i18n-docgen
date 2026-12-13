@@ -20,7 +20,7 @@
 // Family rules: a height:100% chain (never 100vh), one scroller per area.
 import { copyToClipboard } from "quasar";
 import {
-  AiSetupOffer, BootModelLoad, HelpDrawer, Icon, LlmUiHosts, pushToast, shellMenuLabels, shellTrayLabels, useAiTasksNav,
+  AiSetupOffer, BootModelLoad, HelpDrawer, HelpNavItem, Icon, LlmUiHosts, pushToast, shellMenuLabels, shellTrayLabels, useAiTasksNav,
   warmModelId,
 } from "@delebash/ui";
 import { computed, onBeforeUnmount, onMounted, watch } from "vue";
@@ -134,6 +134,7 @@ onBeforeUnmount(() => {
               </q-badge>
             </q-item-section>
           </q-item>
+          <HelpNavItem />
         </q-list>
         <!-- the name every acceptance is stamped with (Settings → Reviewer) — this app's -->
         <div class="shell__foot">

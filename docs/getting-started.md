@@ -33,6 +33,8 @@ identical rule.
 
 ## First launch
 
+Choose **Help** in the sidebar to open this guide.
+
 1. The boot splash may show a model bar — that's the app warming your default
    local AI model into memory so the first translation doesn't pay the load cost.
    **Continue without waiting** is available as soon as the warm-up screen appears. It opens the app
